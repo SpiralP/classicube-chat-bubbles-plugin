@@ -153,7 +153,7 @@ dependencies = [
 
 [[package]]
 name = "classicube-chat-bubbles-plugin"
-version = "1.2.11"
+version = "1.2.12"
 dependencies = [
  "anyhow",
  "backtrace",
