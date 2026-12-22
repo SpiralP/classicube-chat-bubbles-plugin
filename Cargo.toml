@@ -16,8 +16,8 @@ classicube-relay = { git = "https://github.com/SpiralP/rust-classicube-relay.git
 classicube-sys = "=6.0.4"
 futures = "=0.3.34"
 serde = { version = "=1.0.230", features = ["derive"] }
-tracing = "=0.1.44"
-tracing-subscriber = { version = "=0.3.23", features = ["env-filter"] }
+tracing = "=0.1.45"
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter"] }
 zstd = "=0.14.5"
 
 [build-dependencies]
